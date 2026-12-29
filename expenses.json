@@ -1,0 +1,17 @@
+[
+    {
+        "name": "bat",
+        "amount": 1000.0,
+        "category": "personal"
+    },
+    {
+        "name": "oil",
+        "amount": 400.0,
+        "category": "personal"
+    },
+    {
+        "name": "copy",
+        "amount": 100.0,
+        "category": "home"
+    }
+]
